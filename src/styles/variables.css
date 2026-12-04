@@ -1,0 +1,79 @@
+:root {
+  --color-navy: #101d30;
+  --color-steel: #243a54;
+  --color-orange: #e88a36;
+  --color-cloud: #f3f5f7;
+  --color-white: #ffffff;
+
+  --color-navy-rgb: 16, 29, 48;
+  --color-steel-rgb: 36, 58, 84;
+  --color-orange-rgb: 232, 138, 54;
+
+  --color-text: var(--color-navy);
+  --color-text-muted: var(--color-steel);
+  --color-bg: var(--color-white);
+  --color-bg-alt: var(--color-cloud);
+  --color-border: rgb(var(--color-steel-rgb) / 0.16);
+  --color-focus: var(--color-orange);
+
+  --font-heading: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.75rem;
+  --fs-4xl: 3.5rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --lh-tight: 1.2;
+  --lh-body: 1.6;
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 6rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgb(var(--color-navy-rgb) / 0.08);
+  --shadow-md: 0 8px 24px rgb(var(--color-navy-rgb) / 0.12);
+
+  --container-max: 72rem;
+  --container-pad: var(--space-lg);
+  --header-height: 4.5rem;
+
+  --transition-fast: 180ms ease;
+  --transition-base: 280ms ease;
+
+  --z-header: 100;
+  --z-overlay: 200;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --container-pad: var(--space-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --container-pad: var(--space-2xl);
+    --header-height: 4.75rem;
+  }
+}

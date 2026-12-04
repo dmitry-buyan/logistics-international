@@ -1,0 +1,31 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3xl) var(--container-pad);
+  background-color: var(--color-cloud);
+}
+
+.placeholder {
+  max-width: 36rem;
+  padding: var(--space-2xl);
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.placeholder h1 {
+  margin-bottom: var(--space-md);
+  font-size: var(--fs-2xl);
+}
+
+.placeholder p {
+  color: var(--color-text-muted);
+}
