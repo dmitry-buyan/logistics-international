@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" fill="none" aria-hidden="true">
+  <g opacity="0.35" stroke="#ffffff" stroke-width="1">
+    <path
+      d="M0 200 C180 120 360 80 540 100 C720 120 900 60 1080 90 C1260 120 1350 140 1440 160"
+      stroke-dasharray="4 8"
+      opacity="0.5"
+    />
+    <path
+      d="M120 240 C300 200 480 220 660 190 C840 160 1020 200 1200 170 C1320 150 1380 160 1440 165"
+      stroke-dasharray="3 7"
+      opacity="0.35"
+    />
+  </g>
+  <g fill="#ffffff">
+    <circle cx="220" cy="132" r="2.5" opacity="0.45" />
+    <circle cx="310" cy="118" r="2" opacity="0.35" />
+    <circle cx="420" cy="142" r="2.5" opacity="0.4" />
+    <circle cx="520" cy="108" r="2" opacity="0.3" />
+    <circle cx="640" cy="126" r="3" opacity="0.5" />
+    <circle cx="720" cy="98" r="2" opacity="0.35" />
+    <circle cx="840" cy="134" r="2.5" opacity="0.45" />
+    <circle cx="960" cy="112" r="2" opacity="0.3" />
+    <circle cx="1080" cy="128" r="2.5" opacity="0.4" />
+    <circle cx="1180" cy="104" r="2" opacity="0.35" />
+    <circle cx="1280" cy="138" r="2.5" opacity="0.45" />
+    <circle cx="380" cy="188" r="2" opacity="0.25" />
+    <circle cx="560" cy="176" r="2" opacity="0.28" />
+    <circle cx="760" cy="192" r="2" opacity="0.25" />
+    <circle cx="940" cy="178" r="2" opacity="0.28" />
+    <circle cx="1120" cy="186" r="2" opacity="0.25" />
+  </g>
+</svg>
