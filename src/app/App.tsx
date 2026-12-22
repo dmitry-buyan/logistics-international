@@ -1,6 +1,7 @@
 import { Footer } from '../components/Footer/Footer';
 import { Header } from '../components/Header/Header';
 import { Hero } from '../sections/Hero/Hero';
+import { Services } from '../sections/Services/Services';
 import styles from './App.module.css';
 
 export function App() {
@@ -9,6 +10,7 @@ export function App() {
       <Header />
       <main className={styles.main}>
         <Hero />
+        <Services />
       </main>
       <Footer />
     </div>
